@@ -1,0 +1,65 @@
+kata,kategori,varian,fuzzy
+anjing,umpatan,anjg|anjrit|anjir|njing|njir|anying|anjink|ajg|anjng|ajng|anjeng,ya
+bangsat,umpatan,bngst|bgst|bangsad|bngsd|bgsd|bngsat|bangst|bgsat|bangsyat,ya
+babi,umpatan,,tidak
+bajingan,umpatan,bajingn|bjingan|jingan|bjng|bajngan|bjngn,ya
+brengsek,umpatan,brengsk|brngsk|brengsex,ya
+kampret,umpatan,kmpret|kampretos|kmprt,ya
+tolol,umpatan,tll|tololl|tlol,ya
+goblok,umpatan,gblk|goblog|gblg|goblo|gblok|gobl0k,ya
+sialan,umpatan,sialn,ya
+keparat,umpatan,kprt,ya
+jancok,umpatan,jancuk|jancik|dancok|dancuk|jcok|jncok,ya
+asu,umpatan,,tidak
+tai,umpatan,taik|tahi,tidak
+bacot,umpatan,bacod|bcot,ya
+kontol,umpatan,kntl|kentol|kontl|kntol|konthol,ya
+memek,umpatan,,tidak
+ngentot,umpatan,ngntd|ngentod|ngntot|entot,tidak
+sinting,umpatan,sntng|snting,ya
+mampus,umpatan,mampos|mmpus,ya
+lonte,umpatan,lnt,ya
+bangke,umpatan,bgke|bangkai,ya
+kunyuk,umpatan,,ya
+bedebah,umpatan,,ya
+fuck,umpatan,fck|fuk|fucking|fuckin,tidak
+shit,umpatan,shyt,tidak
+bitch,umpatan,btch,tidak
+asshole,umpatan,,tidak
+bodoh,hinaan,bdh|bodo|bodh|bdoh,ya
+dungu,hinaan,,ya
+idiot,hinaan,idiut,ya
+bego,hinaan,,tidak
+dongo,hinaan,dongok,ya
+bloon,hinaan,,tidak
+gendeng,hinaan,gendheng,ya
+munafik,hinaan,,ya
+pecundang,hinaan,,ya
+sampah,hinaan,smph,ya
+cacat,hinaan,,tidak
+najis,hinaan,,tidak
+monyet,hinaan,,tidak
+stupid,hinaan,,tidak
+moron,hinaan,,tidak
+dumb,hinaan,,tidak
+otak udang,hinaan,,tidak
+gak punya otak,hinaan,ga punya otak|nggak punya otak|tidak punya otak|gak ada otak|ga ada otak,tidak
+gendut,body_shaming,gembrot|gndut,tidak
+jelek,body_shaming,jlek,tidak
+burik,body_shaming,,tidak
+kerempeng,body_shaming,,tidak
+cungkring,body_shaming,,tidak
+bantet,body_shaming,,tidak
+dower,body_shaming,,tidak
+buruk rupa,body_shaming,,tidak
+mutilasi,kekerasan,,tidak
+bunuh,kekerasan,,tidak
+bantai,kekerasan,,tidak
+gorok,kekerasan,,tidak
+bacok,kekerasan,,tidak
+pancung,kekerasan,,tidak
+perkosa,kekerasan,pemerkosaan|memperkosa|diperkosa,tidak
+mati aja,ancaman,mati saja|mending mati|bunuh diri aja|bunuh diri saja,tidak
+gue habisin,ancaman,gua habisin|gw habisin|aku habisin,tidak
+gue bunuh,ancaman,gua bunuh|gw bunuh,tidak
+kill yourself,ancaman,kys|go die,tidak

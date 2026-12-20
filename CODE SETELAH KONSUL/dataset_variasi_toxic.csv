@@ -1,0 +1,429 @@
+﻿id,komentar,label,jenis_variasi,kata_dasar,kategori,sumber
+1,komentarnya sadis kayak mau p a n c u n g orang,1,huruf_dipisah,pancung,kekerasan,sintetis
+2,mutiara dari laut selatan cantik banget,0,bukan_toxic,,bukan_toxic,sintetis
+3,"kreator bacotnya, turun aja videonya wkwk",1,imbuhan,bacot,umpatan,sintetis
+4,"udah deh jangan sok pinter, s-mpah",1,sensor_simbol_lain,sampah,hinaan,sintetis
+5,kok bisa ada yang tega bacok orang.,1,polos,bacok,kekerasan,sintetis
+6,Videonya serem kayak berita m*tilasi.,1,sensor_bintang,mutilasi,kekerasan,sintetis
+7,bangkai banget sih lu 🙄,1,singkatan,bangke,umpatan,sintetis
+8,"dasar anj_ng, kontennya gak guna",1,sensor_simbol_lain,anjing,umpatan,sintetis
+9,shit lah ini konten 🙄,1,polos,shit,umpatan,sintetis
+10,gw habisin lu di jalan,1,ancaman,gw habisin lu di jalan,ancaman,sintetis
+11,makin lama makin si*lan aja kontennya 🙄,1,sensor_bintang,sialan,umpatan,sintetis
+12,Ih sialan amat sih!!!,1,polos,sialan,umpatan,sintetis
+13,"Komentar kayak gini bikin emosi, dasar dungu wkwk",1,polos,dungu,hinaan,sintetis
+14,idiot banget sih lu,1,polos,idiot,hinaan,sintetis
+15,komentarnya sadis kayak mau membantai orang.,1,imbuhan,bantai,kekerasan,sintetis
+16,"Komentar kayak gini bikin emosi, dasar bajing😒n",1,emoji_sisip,bajingan,umpatan,sintetis
+17,makin lama makin idiut aja kontennya wkwk,1,singkatan,idiot,hinaan,sintetis
+18,jangan sampai ada bantaî lagi di negeri ini,1,aksen_unicode,bantai,kekerasan,sintetis
+19,5i4l*n lu semua yang nonton 😡,1,campuran,sialan,umpatan,sintetis
+20,"udah deh jangan sok pinter, bacoot lu!!!",1,variasi_sulit,bacot,umpatan,sintetis
+21,"komentar kayak gini bikin emosi, dasar KoNtOl!!!",1,kapital_campur,kontol,umpatan,sintetis
+22,"dasar a n j i n g, kontennya gak guna!!!",1,huruf_dipisah,anjing,umpatan,sintetis
+23,sumpah ini orang munafik parah,1,polos,munafik,hinaan,sintetis
+24,"badannya BaNtEt, gak enak diliat wkwk",1,kapital_campur,bantet,body_shaming,sintetis
+25,lagi rame banget ya pembahasannya,0,bukan_toxic,,bukan_toxic,sintetis
+26,ih babilah amat sih wkwk,1,imbuhan,babi,umpatan,sintetis
+27,"udah deh jangan sok pinter, tll",1,singkatan,tolol,umpatan,sintetis
+28,"udah deh jangan sok pinter, si-lan wkwk",1,sensor_simbol_lain,sialan,umpatan,sintetis
+29,what a f.u.c.k take 🙄,1,huruf_dipisah,fuck,umpatan,sintetis
+30,"udah deh jangan sok pinter, goblk",1,singkatan_lanjutan,goblok,umpatan,sintetis
+31,komentarnya sadis kayak mau bantâi orang.,1,aksen_unicode,bantai,kekerasan,sintetis
+32,Percuma ngomong sama orang idiot.,1,polos,idiot,hinaan,sintetis
+33,tahun depan semoga lebih baik,0,bukan_toxic,,bukan_toxic,sintetis
+34,p-e-c-u-n-d-a-n-g banget sih lu 🙄,1,huruf_dipisah,pecundang,hinaan,sintetis
+35,mampusnya lu semua yang nonton 🙄,1,imbuhan,mampus,umpatan,sintetis
+36,ngomong apa sih lu goblok,1,polos,goblok,umpatan,sintetis
+37,komentarnya sadis kayak mau g0r0k orang wkwk,1,leetspeak,gorok,kekerasan,sintetis
+38,Percuma ngomong sama orang t-lol,1,sensor_simbol_lain,tolol,umpatan,sintetis
+39,Jangan sampai ada m*tilasi lagi di negeri ini 😡,1,sensor_bintang,mutilasi,kekerasan,sintetis
+40,Percuma ngomong sama orang br*ngsek!!!,1,sensor_bintang,brengsek,umpatan,sintetis
+41,rumah sakit itu punya bangsal baru,0,bukan_toxic,,bukan_toxic,sintetis
+42,makasih penjelasannya kak,0,bukan_toxic,,bukan_toxic,sintetis
+43,"menurutku kurang setuju sih, tapi gapapa",0,bukan_toxic,,bukan_toxic,sintetis
+44,what a 5h*t take.,1,campuran,shit,umpatan,sintetis
+45,What a biiiitch take wkwk,1,huruf_berulang,bitch,umpatan,sintetis
+46,Lu tuh sampah tau gak,1,polos,sampah,hinaan,sintetis
+47,dgn hormat saya sampaikan,0,bukan_toxic,,bukan_toxic,sintetis
+48,lu f-u-c-k banget wkwk,1,huruf_dipisah,fuck,umpatan,sintetis
+49,"makasih infonya, bermanfaat",0,bukan_toxic,,bukan_toxic,sintetis
+50,"Kreator b*ngke, turun aja videonya!!!",1,sensor_bintang,bangke,umpatan,sintetis
+51,duh jadi kangen kampung halaman,0,bukan_toxic,,bukan_toxic,sintetis
+52,ih 5inting amat sih 😡,1,leetspeak,sinting,umpatan,sintetis
+53,gue habisin lu kalau ketemu,1,ancaman,gue habisin lu kalau ketemu,ancaman,sintetis
+54,"komentar kayak gini bikin emosi, dasar bajingan",1,polos,bajingan,umpatan,sintetis
+55,ih kampert amat sih,1,singkatan_lanjutan,kampret,umpatan,sintetis
+56,"udah deh jangan sok pinter, bgst",1,singkatan_lanjutan,bangsat,umpatan,sintetis
+57,komentarnya sadis kayak mau buuuunuh orang.,1,huruf_berulang,bunuh,kekerasan,sintetis
+58,jangan sampai ada b.a.c.o.k lagi di negeri ini 🙄,1,huruf_dipisah,bacok,kekerasan,sintetis
+59,ih bajiiingan amat sih wkwk,1,huruf_berulang,bajingan,umpatan,sintetis
+60,what a st*pid take 😡,1,sensor_bintang,stupid,hinaan,sintetis
+61,ih BaBi amat sih 🙄,1,kapital_campur,babi,umpatan,sintetis
+62,"komentar kayak gini bikin emosi, dasar bodoh 🙄",1,polos,bodoh,hinaan,sintetis
+63,t3rima k4sih infonya,0,bukan_toxic,,bukan_toxic,sintetis
+64,bagian akhirnya kocak,0,bukan_toxic,,bukan_toxic,sintetis
+65,4nj1ng banget sih lu.,1,leetspeak,anjing,umpatan,sintetis
+66,"sabar ya, semuanya ada prosesnya",0,bukan_toxic,,bukan_toxic,sintetis
+67,you are such a asshole,1,polos,asshole,umpatan,sintetis
+68,baj_ngan banget sih lu,1,sensor_simbol_lain,bajingan,umpatan,sintetis
+69,lagunya enak buat nemenin kerja,0,bukan_toxic,,bukan_toxic,sintetis
+70,"kreator k*parat, turun aja videonya 🙄",1,sensor_bintang,keparat,umpatan,sintetis
+71,"Komentar kayak gini bikin emosi, dasar j a n c o k wkwk",1,huruf_dipisah,jancok,umpatan,sintetis
+72,mending lu mati aja deh,1,ancaman,mending lu mati aja deh,ancaman,sintetis
+73,"komentar kayak gini bikin emosi, dasar s*mpah",1,sensor_bintang,sampah,hinaan,sintetis
+74,salut sama kerja kerasnya,0,bukan_toxic,,bukan_toxic,sintetis
+75,a b c d e f g,0,bukan_toxic,,bukan_toxic,sintetis
+76,Ngomong apa sih lu dong0!!!,1,leetspeak,dongo,hinaan,sintetis
+77,"komentar kayak gini bikin emosi, dasar sialan!!!",1,polos,sialan,umpatan,sintetis
+78,kerja bagus tim,0,bukan_toxic,,bukan_toxic,sintetis
+79,mantap jiwa 👍👍👍,0,bukan_toxic,,bukan_toxic,sintetis
+80,aku suka musiknya,0,bukan_toxic,,bukan_toxic,sintetis
+81,"udah deh jangan sok pinter, bajingan 😡",1,polos,bajingan,umpatan,sintetis
+82,ngeri banget ada kasus bantai lagi!!!,1,polos,bantai,kekerasan,sintetis
+83,"Komentar kayak gini bikin emosi, dasar b#bi wkwk",1,sensor_simbol_lain,babi,umpatan,sintetis
+84,tolong dibaca sampai habis,0,bukan_toxic,,bukan_toxic,sintetis
+85,"komentar kayak gini bikin emosi, dasar b💩cot",1,emoji_sisip,bacot,umpatan,sintetis
+86,makin lama makin goblooook aja kontennya,1,huruf_berulang,goblok,umpatan,sintetis
+87,lu tuh jancok tau gak.,1,polos,jancok,umpatan,sintetis
+88,ih t*lol amat sih!!!,1,sensor_bintang,tolol,umpatan,sintetis
+89,kys lah,1,ancaman,kys lah,ancaman,sintetis
+90,sumpah ini orang SiAlAn parah,1,kapital_campur,sialan,umpatan,sintetis
+91,What a b1tch take wkwk,1,leetspeak,bitch,umpatan,sintetis
+92,"dasar bngst, kontennya gak guna",1,singkatan_lanjutan,bangsat,umpatan,sintetis
+93,harus adil dalam menilai,0,bukan_toxic,,bukan_toxic,sintetis
+94,sumpah ini orang b a c o t parah,1,huruf_dipisah,bacot,umpatan,sintetis
+95,latihan tai chi tiap pagi bagus buat lansia,0,konteks_ambigu,,bukan_toxic,sintetis
+96,aku baru nyimak dari awal,0,bukan_toxic,,bukan_toxic,sintetis
+97,kece-kece banget,0,bukan_toxic,,bukan_toxic,sintetis
+98,Makin lama makin bdh aja kontennya wkwk,1,singkatan,bodoh,hinaan,sintetis
+99,sumpah keren abis!!!,0,bukan_toxic,,bukan_toxic,sintetis
+100,"bang sat set bang, cepet banget",0,bukan_toxic,,bukan_toxic,sintetis
+101,ini video terbaik hari ini,0,bukan_toxic,,bukan_toxic,sintetis
+102,bunga mawarnya cantik,0,bukan_toxic,,bukan_toxic,sintetis
+103,ngomong apa sih lu bjng wkwk,1,singkatan,bajingan,umpatan,sintetis
+104,ngomong apa sih lu tlol 😡,1,variasi_sulit,tolol,umpatan,sintetis
+105,makin lama makin bacot aja kontennya 😡,1,polos,bacot,umpatan,sintetis
+106,You are such a sh*t,1,sensor_bintang,shit,umpatan,sintetis
+107,jangan sampai ada bac*k lagi di negeri ini 😡,1,sensor_bintang,bacok,kekerasan,sintetis
+108,"komentar kayak gini bikin emosi, dasar b_ngke wkwk",1,sensor_simbol_lain,bangke,umpatan,sintetis
+109,keren! aku jadi paham sekarang,0,bukan_toxic,,bukan_toxic,sintetis
+110,id1*t banget sih lu,1,campuran,idiot,hinaan,sintetis
+111,percuma ngomong sama orang sampahnya.,1,imbuhan,sampah,hinaan,sintetis
+112,wkwk.... ngakak,0,bukan_toxic,,bukan_toxic,sintetis
+113,percuma ngomong sama orang b#go 🙄,1,sensor_simbol_lain,bego,hinaan,sintetis
+114,percuma ngomong sama orang anjng 😡,1,variasi_sulit,anjing,umpatan,sintetis
+115,"ingat kasus dimutilasi kemarin, bikin merinding",1,imbuhan,mutilasi,kekerasan,sintetis
+116,percuma ngomong sama orang d_ngu wkwk,1,sensor_simbol_lain,dungu,hinaan,sintetis
+117,"awas ya, gua bunuh lu nanti",1,ancaman,"awas ya, gua bunuh lu nanti",ancaman,sintetis
+118,"dasar bangke, kontennya gak guna wkwk",1,polos,bangke,umpatan,sintetis
+119,jancik lu semua yang nonton,1,singkatan,jancok,umpatan,sintetis
+120,tp menurutku masih bisa dibahas,0,bukan_toxic,,bukan_toxic,sintetis
+121,ini asli atau editan?,0,bukan_toxic,,bukan_toxic,sintetis
+122,tebasan harga lagi diskon besar,0,bukan_toxic,,bukan_toxic,sintetis
+123,Bajingn lu semua yang nonton 🙄,1,singkatan,bajingan,umpatan,sintetis
+124,sumpah ini orang dong0 parah.,1,leetspeak,dongo,hinaan,sintetis
+125,videonya serem kayak berita pancuuuung,1,huruf_berulang,pancung,kekerasan,sintetis
+126,kok bisa ada yang tega g*rok orang,1,sensor_bintang,gorok,kekerasan,sintetis
+127,What a fuck take,1,polos,fuck,umpatan,sintetis
+128,"kreator bangke, turun aja videonya wkwk",1,polos,bangke,umpatan,sintetis
+129,Ngomong apa sih lu bacot 😡,1,polos,bacot,umpatan,sintetis
+130,Sumpah ini orang m.u.n.a.f.i.k parah 🙄,1,huruf_dipisah,munafik,hinaan,sintetis
+131,makin lama makin k0nt0l aja kontennya 🙄,1,leetspeak,kontol,umpatan,sintetis
+132,lu tuh ajg tau gak,1,singkatan_lanjutan,anjing,umpatan,sintetis
+133,percuma ngomong sama orang kont0l.,1,leetspeak,kontol,umpatan,sintetis
+134,sinyal di tempat ini jelek banget,0,konteks_ambigu,,bukan_toxic,sintetis
+135,"komentar kayak gini bikin emosi, dasar JaNcOk",1,kapital_campur,jancok,umpatan,sintetis
+136,"dasar an jing, kontennya gak guna",1,variasi_sulit,anjing,umpatan,sintetis
+137,kebun binatang punya monyet yang lucu,0,konteks_ambigu,,bukan_toxic,sintetis
+138,lu tuh booodoh tau gak,1,huruf_berulang,bodoh,hinaan,sintetis
+139,"dasar b-a-n-t-e-t, malu-maluin 😡",1,huruf_dipisah,bantet,body_shaming,sintetis
+140,informasinya perlu dicek lagi sumbernya,0,bukan_toxic,,bukan_toxic,sintetis
+141,ngomong apa sih lu baacot!!!,1,huruf_berulang,bacot,umpatan,sintetis
+142,komentarnya sadis kayak mau dimutilasi orang 🙄,1,imbuhan,mutilasi,kekerasan,sintetis
+143,"dasar jelék, malu-maluin wkwk",1,aksen_unicode,jelek,body_shaming,sintetis
+144,ih kntl amat sih,1,singkatan_lanjutan,kontol,umpatan,sintetis
+145,ngeri banget ada kasus digorok lagi!!!,1,imbuhan,gorok,kekerasan,sintetis
+146,Ngeri banget ada kasus pancung lagi 🙄,1,polos,pancung,kekerasan,sintetis
+147,kesabaran ada batasnya tapi tetap sabar ya,0,bukan_toxic,,bukan_toxic,sintetis
+148,ngomong apa sih lu b4ngke 😡,1,leetspeak,bangke,umpatan,sintetis
+149,sumpah ini orang l*nt3 parah,1,campuran,lonte,umpatan,sintetis
+150,ngomong apa sih lu snting,1,variasi_sulit,sinting,umpatan,sintetis
+151,ikut menyimak dulu deh,0,bukan_toxic,,bukan_toxic,sintetis
+152,s*nting lu semua yang nonton 🙄,1,sensor_bintang,sinting,umpatan,sintetis
+153,komentarnya sadis kayak mau m-tilasi orang,1,sensor_simbol_lain,mutilasi,kekerasan,sintetis
+154,ini kapan tayangnya ya?,0,bukan_toxic,,bukan_toxic,sintetis
+155,gblg banget sih lu 🙄,1,singkatan,goblok,umpatan,sintetis
+156,kok bisa orang jlek gini tampil di tiktok.,1,singkatan,jelek,body_shaming,sintetis
+157,s🤬mpah lu semua yang nonton!!!,1,emoji_sisip,sampah,hinaan,sintetis
+158,nonton sambil ngopi enak nih,0,bukan_toxic,,bukan_toxic,sintetis
+159,"penjelasannya runtut, mudah dipahami",0,bukan_toxic,,bukan_toxic,sintetis
+160,"komentar kayak gini bikin emosi, dasar m u n a f i k wkwk",1,huruf_dipisah,munafik,hinaan,sintetis
+161,suaranya enak didengar,0,bukan_toxic,,bukan_toxic,sintetis
+162,kmpret banget sih lu,1,singkatan_lanjutan,kampret,umpatan,sintetis
+163,kameranya jernih banget,0,bukan_toxic,,bukan_toxic,sintetis
+164,kucing oren emang selalu menggemaskan,0,bukan_toxic,,bukan_toxic,sintetis
+165,k*ren sih,0,bukan_toxic,,bukan_toxic,sintetis
+166,ayo kita diskusi dengan kepala dingin,0,bukan_toxic,,bukan_toxic,sintetis
+167,kont_l lu semua yang nonton.,1,sensor_simbol_lain,kontol,umpatan,sintetis
+168,gobl-k lu semua yang nonton!!!,1,sensor_simbol_lain,goblok,umpatan,sintetis
+169,Smph banget sih lu 🙄,1,singkatan,sampah,hinaan,sintetis
+170,Percuma ngomong sama orang tolol 🙄,1,polos,tolol,umpatan,sintetis
+171,jangan sampai ada b*cok lagi di negeri ini,1,campuran,bacok,kekerasan,sintetis
+172,mati saja lu sana,1,ancaman,mati saja lu sana,ancaman,sintetis
+173,"komentar kayak gini bikin emosi, dasar du😡gu wkwk",1,emoji_sisip,dungu,hinaan,sintetis
+174,"komentar kayak gini bikin emosi, dasar ba ngsat 🙄",1,variasi_sulit,bangsat,umpatan,sintetis
+175,wah ini informatif sekali,0,bukan_toxic,,bukan_toxic,sintetis
+176,T💩lol banget sih lu wkwk,1,emoji_sisip,tolol,umpatan,sintetis
+177,"komentar kayak gini bikin emosi, dasar mampüs 😡",1,aksen_unicode,mampus,umpatan,sintetis
+178,jelas dan to the point,0,bukan_toxic,,bukan_toxic,sintetis
+179,lu tuh b4c0t tau gak 🙄,1,leetspeak,bacot,umpatan,sintetis
+180,"kreator babi, turun aja videonya 🙄",1,polos,babi,umpatan,sintetis
+181,makin lama makin muuuunafik aja kontennya 😡,1,huruf_berulang,munafik,hinaan,sintetis
+182,Komentarnya sadis kayak mau m*tilasi orang wkwk,1,sensor_bintang,mutilasi,kekerasan,sintetis
+183,bahasanya mudah dimengerti,0,bukan_toxic,,bukan_toxic,sintetis
+184,Biiiitch lah ini konten!!!,1,huruf_berulang,bitch,umpatan,sintetis
+185,Makin lama makin kep*rat aja kontennya,1,sensor_bintang,keparat,umpatan,sintetis
+186,2.000 orang udah nonton,0,bukan_toxic,,bukan_toxic,sintetis
+187,ih baj*ngan amat sih!!!,1,sensor_bintang,bajingan,umpatan,sintetis
+188,"Dasar sntng, kontennya gak guna.",1,singkatan,sinting,umpatan,sintetis
+189,Ngomong apa sih lu brngsk 🙄,1,singkatan,brengsek,umpatan,sintetis
+190,s3m4ngat kak,0,bukan_toxic,,bukan_toxic,sintetis
+191,kapan upload lagi?,0,bukan_toxic,,bukan_toxic,sintetis
+192,mukanya KEREMPENG banget wkwk,1,kapital_campur,kerempeng,body_shaming,sintetis
+193,ngeri banget ada kasus pancung lagi wkwk,1,polos,pancung,kekerasan,sintetis
+194,sehat selalu buat semuanya,0,bukan_toxic,,bukan_toxic,sintetis
+195,w4rn4nya bagus,0,bukan_toxic,,bukan_toxic,sintetis
+196,what a st💩pid take,1,emoji_sisip,stupid,hinaan,sintetis
+197,"dasar gndut, malu-maluin 🙄",1,singkatan,gendut,body_shaming,sintetis
+198,ngomong apa sih lu bodh,1,singkatan_lanjutan,bodoh,hinaan,sintetis
+199,ngomong apa sih lu ajng,1,singkatan_lanjutan,anjing,umpatan,sintetis
+200,"dasar bjngn, kontennya gak guna",1,singkatan_lanjutan,bajingan,umpatan,sintetis
+201,bantal ini empuk banget,0,bukan_toxic,,bukan_toxic,sintetis
+202,videonya serem kayak berita p*nc*ng.,1,sensor_bintang,pancung,kekerasan,sintetis
+203,bangsa kita harus tetap bersatu,0,bukan_toxic,,bukan_toxic,sintetis
+204,you are such a fck wkwk,1,singkatan,fuck,umpatan,sintetis
+205,ih breng5ek amat sih wkwk,1,leetspeak,brengsek,umpatan,sintetis
+206,ceritanya bikin penasaran sampai akhir,0,bukan_toxic,,bukan_toxic,sintetis
+207,kok bisa ada yang tega mutilasinya orang 🙄,1,imbuhan,mutilasi,kekerasan,sintetis
+208,k*ntol banget sih lu,1,sensor_bintang,kontol,umpatan,sintetis
+209,ya ampun lucu banget ekspresinya,0,bukan_toxic,,bukan_toxic,sintetis
+210,kok bisa ada yang tega bac*k orang 🙄,1,sensor_bintang,bacok,kekerasan,sintetis
+211,pagi ini cerah banget,0,bukan_toxic,,bukan_toxic,sintetis
+212,kok bisa orang burik gini tampil di tiktok!!!,1,polos,burik,body_shaming,sintetis
+213,"dasar gend*t, malu-maluin wkwk",1,sensor_bintang,gendut,body_shaming,sintetis
+214,S.mpah banget sih lu 😡,1,sensor_simbol_lain,sampah,hinaan,sintetis
+215,makin lama makin s💩alan aja kontennya,1,emoji_sisip,sialan,umpatan,sintetis
+216,go die you clown,1,ancaman,go die you clown,ancaman,sintetis
+217,mutu videonya bagus,0,bukan_toxic,,bukan_toxic,sintetis
+218,This video is fuck 😡,1,polos,fuck,umpatan,sintetis
+219,"Kreator bego, turun aja videonya",1,polos,bego,hinaan,sintetis
+220,percuma ngomong sama orang bod🤬h,1,emoji_sisip,bodoh,hinaan,sintetis
+221,kok bisa ada yang tega b#nuh orang 🙄,1,sensor_simbol_lain,bunuh,kekerasan,sintetis
+222,ngeri banget ada kasus bac0k lagi,1,leetspeak,bacok,kekerasan,sintetis
+223,Videonya serem kayak berita g-rok wkwk,1,sensor_simbol_lain,gorok,kekerasan,sintetis
+224,Ngomong apa sih lu SiNtInG,1,kapital_campur,sinting,umpatan,sintetis
+225,izin save ya kak,0,bukan_toxic,,bukan_toxic,sintetis
+226,kok bisa ada yang tega pancung orang 🙄,1,polos,pancung,kekerasan,sintetis
+227,videonya singkat tapi padat,0,bukan_toxic,,bukan_toxic,sintetis
+228,ngeri banget ada kasus mutilasi lagi.,1,polos,mutilasi,kekerasan,sintetis
+229,jangan lupa istirahat ya kak,0,bukan_toxic,,bukan_toxic,sintetis
+230,mukanya k3remp3ng banget.,1,leetspeak,kerempeng,body_shaming,sintetis
+231,"udah deh jangan sok pinter, bangsat",1,polos,bangsat,umpatan,sintetis
+232,pemandangannya indah sekali,0,bukan_toxic,,bukan_toxic,sintetis
+233,ih s-i-a-l-a-n amat sih!!!,1,huruf_dipisah,sialan,umpatan,sintetis
+234,kok bisa ada yang tega gor-k orang wkwk,1,sensor_simbol_lain,gorok,kekerasan,sintetis
+235,mukanya j.lek banget wkwk,1,sensor_simbol_lain,jelek,body_shaming,sintetis
+236,bagus bgt!!!,0,bukan_toxic,,bukan_toxic,sintetis
+237,S i n t i n g banget sih lu,1,huruf_dipisah,sinting,umpatan,sintetis
+238,tolong dong bahas lebih lengkap,0,bukan_toxic,,bukan_toxic,sintetis
+239,you are such a shiit wkwk,1,huruf_berulang,shit,umpatan,sintetis
+240,videonya serem kayak berita panc*ng,1,sensor_bintang,pancung,kekerasan,sintetis
+241,baru tau ada cara kayak gini,0,bukan_toxic,,bukan_toxic,sintetis
+242,f*ck lah ini konten,1,sensor_bintang,fuck,umpatan,sintetis
+243,sumpah ini orang gblok parah wkwk,1,variasi_sulit,goblok,umpatan,sintetis
+244,komentarnya sadis kayak mau bunuh orang,1,polos,bunuh,kekerasan,sintetis
+245,"bacaan yang menarik, makasih",0,bukan_toxic,,bukan_toxic,sintetis
+246,terharu liat ending-nya,0,bukan_toxic,,bukan_toxic,sintetis
+247,"Komentar kayak gini bikin emosi, dasar kampert",1,variasi_sulit,kampret,umpatan,sintetis
+248,lu tuh bangsat tau gak,1,polos,bangsat,umpatan,sintetis
+249,ih k*r3mp3ng banget penampilannya!!!,1,campuran,kerempeng,body_shaming,sintetis
+250,ilmunya kepake banget buat aku,0,bukan_toxic,,bukan_toxic,sintetis
+251,m4n74p jiwa,0,bukan_toxic,,bukan_toxic,sintetis
+252,"kreator kontol, turun aja videonya.",1,polos,kontol,umpatan,sintetis
+253,You are such a stupid wkwk,1,polos,stupid,hinaan,sintetis
+254,lu tuh b-bi tau gak.,1,sensor_simbol_lain,babi,umpatan,sintetis
+255,"nonton ini habis lembur, jadi segar lagi",0,bukan_toxic,,bukan_toxic,sintetis
+256,Mukanya g_ndut banget,1,sensor_simbol_lain,gendut,body_shaming,sintetis
+257,"kreator mam🤬us, turun aja videonya",1,emoji_sisip,mampus,umpatan,sintetis
+258,kok bisa ada yang tega gorok orang,1,polos,gorok,kekerasan,sintetis
+259,gua bunuh juga lama-lama,1,ancaman,gua bunuh juga lama-lama,ancaman,sintetis
+260,"anaknya lucu, mirip ayahnya",0,bukan_toxic,,bukan_toxic,sintetis
+261,"komentar kayak gini bikin emosi, dasar BABI",1,kapital_campur,babi,umpatan,sintetis
+262,Jangan sampai ada bun.h lagi di negeri ini,1,sensor_simbol_lain,bunuh,kekerasan,sintetis
+263,ngomong apa sih lu mampus.,1,polos,mampus,umpatan,sintetis
+264,sumpah ini orang sintinglah parah wkwk,1,imbuhan,sinting,umpatan,sintetis
+265,**bagus** videonya,0,bukan_toxic,,bukan_toxic,sintetis
+266,ih k.o.n.t.o.l amat sih wkwk,1,huruf_dipisah,kontol,umpatan,sintetis
+267,lu tuh jancok tau gak wkwk,1,polos,jancok,umpatan,sintetis
+268,anjng banget sih lu,1,singkatan_lanjutan,anjing,umpatan,sintetis
+269,"dasar k0nt0l, kontennya gak guna 😡",1,leetspeak,kontol,umpatan,sintetis
+270,semoga sehat selalu ya kak,0,bukan_toxic,,bukan_toxic,sintetis
+271,"bagus kak, lanjutkan!",0,bukan_toxic,,bukan_toxic,sintetis
+272,ih munafiknya amat sih 😡,1,imbuhan,munafik,hinaan,sintetis
+273,ih b4b1 amat sih.,1,leetspeak,babi,umpatan,sintetis
+274,sumpah ini orang lontenya parah,1,imbuhan,lonte,umpatan,sintetis
+275,d o n g o banget sih lu!!!,1,huruf_dipisah,dongo,hinaan,sintetis
+276,"Dasar bantet, malu-maluin.",1,polos,bantet,body_shaming,sintetis
+277,videonya serem kayak berita p*ncung!!!,1,campuran,pancung,kekerasan,sintetis
+278,sumpah ini orang kmpret parah,1,singkatan,kampret,umpatan,sintetis
+279,"komentar kayak gini bikin emosi, dasar sâmpah",1,aksen_unicode,sampah,hinaan,sintetis
+280,h3bat banget,0,bukan_toxic,,bukan_toxic,sintetis
+281,persatuan itu penting,0,bukan_toxic,,bukan_toxic,sintetis
+282,lu tuh snting tau gak,1,singkatan_lanjutan,sinting,umpatan,sintetis
+283,lu tuh babi tau gak 😡,1,polos,babi,umpatan,sintetis
+284,ih bajiingan amat sih 😡,1,huruf_berulang,bajingan,umpatan,sintetis
+285,*mantap* banget,0,bukan_toxic,,bukan_toxic,sintetis
+286,ngeri banget ada kasus buuuunuh lagi,1,huruf_berulang,bunuh,kekerasan,sintetis
+287,Kok bisa ada yang tega b*nuh orang!!!,1,sensor_bintang,bunuh,kekerasan,sintetis
+288,sumpah ini orang brengseeeek parah wkwk,1,huruf_berulang,brengsek,umpatan,sintetis
+289,lu assh*le banget,1,sensor_bintang,asshole,umpatan,sintetis
+290,aku tunggu part 2 nya,0,bukan_toxic,,bukan_toxic,sintetis
+291,suasananya adem banget,0,bukan_toxic,,bukan_toxic,sintetis
+292,mukanya bantet banget,1,polos,bantet,body_shaming,sintetis
+293,dari tadi ngulang terus nontonnya,0,bukan_toxic,,bukan_toxic,sintetis
+294,"komentar kayak gini bikin emosi, dasar bégo",1,aksen_unicode,bego,hinaan,sintetis
+295,percuma ngomong sama orang munafk,1,singkatan_lanjutan,munafik,hinaan,sintetis
+296,ih janc*k amat sih 😡,1,sensor_bintang,jancok,umpatan,sintetis
+297,komentarnya sadis kayak mau pâncung orang!!!,1,aksen_unicode,pancung,kekerasan,sintetis
+298,pembawaannya tenang banget,0,bukan_toxic,,bukan_toxic,sintetis
+299,pertama kali nonton dan langsung suka,0,bukan_toxic,,bukan_toxic,sintetis
+300,Ngomong apa sih lu bnagsat,1,variasi_sulit,bangsat,umpatan,sintetis
+301,this video is fuk 😡,1,singkatan,fuck,umpatan,sintetis
+302,kok bisa gitu ya? penasaran,0,bukan_toxic,,bukan_toxic,sintetis
+303,lu tuh siinting tau gak,1,huruf_berulang,sinting,umpatan,sintetis
+304,"kreator br*ngsek, turun aja videonya 🙄",1,sensor_bintang,brengsek,umpatan,sintetis
+305,"dasar 1di0t, kontennya gak guna",1,leetspeak,idiot,hinaan,sintetis
+306,"udah deh jangan sok pinter, bodoh!!!",1,polos,bodoh,hinaan,sintetis
+307,ih j3l3k banget penampilannya 🙄,1,leetspeak,jelek,body_shaming,sintetis
+308,mukanya bur*k banget,1,sensor_bintang,burik,body_shaming,sintetis
+309,"semangat terus kak, ditunggu video selanjutnya",0,bukan_toxic,,bukan_toxic,sintetis
+310,tahi lalat di pipinya manis,0,konteks_ambigu,,bukan_toxic,sintetis
+311,"komentar kayak gini bikin emosi, dasar bego!!!",1,polos,bego,hinaan,sintetis
+312,rame banget kolom komentarnya,0,bukan_toxic,,bukan_toxic,sintetis
+313,4nj1ng lu semua yang nonton.,1,leetspeak,anjing,umpatan,sintetis
+314,aku setuju sama pendapat kakak,0,bukan_toxic,,bukan_toxic,sintetis
+315,"dasar bajingan, kontennya gak guna 🙄",1,polos,bajingan,umpatan,sintetis
+316,kok bisa ada yang tega mutilasinya orang,1,imbuhan,mutilasi,kekerasan,sintetis
+317,anjuran dokter perlu dipatuhi,0,bukan_toxic,,bukan_toxic,sintetis
+318,ok-ok aja sih menurutku,0,bukan_toxic,,bukan_toxic,sintetis
+319,"dasar BRENGSEK, kontennya gak guna",1,kapital_campur,brengsek,umpatan,sintetis
+320,Videonya serem kayak berita goooorok.,1,huruf_berulang,gorok,kekerasan,sintetis
+321,lucu parah wkwk 😂,0,bukan_toxic,,bukan_toxic,sintetis
+322,dukung terus kebenaran terungkap,0,bukan_toxic,,bukan_toxic,sintetis
+323,janc#k lu semua yang nonton,1,sensor_simbol_lain,jancok,umpatan,sintetis
+324,Sumpah ini orang sinting parah,1,polos,sinting,umpatan,sintetis
+325,makin lama makin sintiiiing aja kontennya,1,huruf_berulang,sinting,umpatan,sintetis
+326,"kreator babi, turun aja videonya!!!",1,polos,babi,umpatan,sintetis
+327,lu tuh bab1 tau gak,1,leetspeak,babi,umpatan,sintetis
+328,yg penting ikhlas,0,bukan_toxic,,bukan_toxic,sintetis
+329,Videonya serem kayak berita mutilasi 😡,1,polos,mutilasi,kekerasan,sintetis
+330,kapan-kapan bahas topik lain juga dong,0,bukan_toxic,,bukan_toxic,sintetis
+331,makin lama makin toolol aja kontennya,1,huruf_berulang,tolol,umpatan,sintetis
+332,"udah deh jangan sok pinter, bacot wkwk",1,polos,bacot,umpatan,sintetis
+333,br3ngs3k banget sih lu wkwk,1,leetspeak,brengsek,umpatan,sintetis
+334,"badannya cungkring, gak enak diliat!!!",1,polos,cungkring,body_shaming,sintetis
+335,Jangan sampai ada mutilasi lagi di negeri ini,1,polos,mutilasi,kekerasan,sintetis
+336,harganya berapa ya?,0,bukan_toxic,,bukan_toxic,sintetis
+337,sumpah ini orang br*ngs3k parah!!!,1,campuran,brengsek,umpatan,sintetis
+338,ih kooontol amat sih,1,huruf_berulang,kontol,umpatan,sintetis
+339,gobl💩k banget sih lu,1,emoji_sisip,goblok,umpatan,sintetis
+340,pagi-pagi udah nonton ini,0,bukan_toxic,,bukan_toxic,sintetis
+341,ceritanya bikin nangis,0,bukan_toxic,,bukan_toxic,sintetis
+342,Sumpah ini orang bajngan parah wkwk,1,variasi_sulit,bajingan,umpatan,sintetis
+343,this video is b*tch wkwk,1,campuran,bitch,umpatan,sintetis
+344,"cara jelasinnya santai, aku suka",0,bukan_toxic,,bukan_toxic,sintetis
+345,bunuh diri aja lu daripada nyusahin,1,ancaman,bunuh diri aja lu daripada nyusahin,ancaman,sintetis
+346,4ku s3tuju sama ini,0,bukan_toxic,,bukan_toxic,sintetis
+347,komentarnya sadis kayak mau m*t*lasi orang,1,sensor_bintang,mutilasi,kekerasan,sintetis
+348,"gorengannya enak, minta resepnya",0,bukan_toxic,,bukan_toxic,sintetis
+349,percuma ngomong sama orang samp*h,1,sensor_bintang,sampah,hinaan,sintetis
+350,komentarnya sadis kayak mau bun*h orang 😡,1,sensor_bintang,bunuh,kekerasan,sintetis
+351,"tempatnya bagus, lokasinya di mana kak?",0,bukan_toxic,,bukan_toxic,sintetis
+352,ngomong apa sih lu sampahlah,1,imbuhan,sampah,hinaan,sintetis
+353,lu stup.d banget wkwk,1,sensor_simbol_lain,stupid,hinaan,sintetis
+354,jgn lupa follow ya,0,bukan_toxic,,bukan_toxic,sintetis
+355,"udah deh jangan sok pinter, munafik",1,polos,munafik,hinaan,sintetis
+356,percuma ngomong sama orang gblk,1,singkatan_lanjutan,goblok,umpatan,sintetis
+357,jancok banget sih lu,1,polos,jancok,umpatan,sintetis
+358,percuma ngomong sama orang 54mpah 😡,1,leetspeak,sampah,hinaan,sintetis
+359,kualitas videonya makin bagus,0,bukan_toxic,,bukan_toxic,sintetis
+360,f*ck lah ini konten!!!,1,sensor_bintang,fuck,umpatan,sintetis
+361,ide ceritanya orisinal,0,bukan_toxic,,bukan_toxic,sintetis
+362,kacang goreng buatan ibu juga enak,0,bukan_toxic,,bukan_toxic,sintetis
+363,"pembahasannya seimbang, suka",0,bukan_toxic,,bukan_toxic,sintetis
+364,makin lama makin bnagsat aja kontennya,1,singkatan_lanjutan,bangsat,umpatan,sintetis
+365,terima kasih sudah mengingatkan,0,bukan_toxic,,bukan_toxic,sintetis
+366,top-tier!,0,bukan_toxic,,bukan_toxic,sintetis
+367,"udah deh jangan sok pinter, bacot 😡",1,polos,bacot,umpatan,sintetis
+368,"ingat kasus b4ntai kemarin, bikin merinding 🙄",1,leetspeak,bantai,kekerasan,sintetis
+369,komentarnya sadis kayak mau PANCUNG orang,1,kapital_campur,pancung,kekerasan,sintetis
+370,kontennya biasa aja sih,0,bukan_toxic,,bukan_toxic,sintetis
+371,videonya panjang tapi worth it,0,bukan_toxic,,bukan_toxic,sintetis
+372,kok bisa orang j3l3k gini tampil di tiktok.,1,leetspeak,jelek,body_shaming,sintetis
+373,kucingnya gendut lucu banget,0,konteks_ambigu,,bukan_toxic,sintetis
+374,"tutorialnya jelas, sangat membantu",0,bukan_toxic,,bukan_toxic,sintetis
+375,kita tunggu saja hasil resminya,0,bukan_toxic,,bukan_toxic,sintetis
+376,Ngeri banget ada kasus dimutilasi lagi wkwk,1,imbuhan,mutilasi,kekerasan,sintetis
+377,"dasar jancok, kontennya gak guna 😡",1,polos,jancok,umpatan,sintetis
+378,topik yang bagus buat dibahas bareng,0,bukan_toxic,,bukan_toxic,sintetis
+379,lu tuh képarat tau gak!!!,1,aksen_unicode,keparat,umpatan,sintetis
+380,njing banget sih lu!!!,1,singkatan,anjing,umpatan,sintetis
+381,Lu assh*le banget,1,sensor_bintang,asshole,umpatan,sintetis
+382,kampr#t lu semua yang nonton,1,sensor_simbol_lain,kampret,umpatan,sintetis
+383,Jangan sampai ada p4ncung lagi di negeri ini,1,leetspeak,pancung,kekerasan,sintetis
+384,makin lama makin tlol aja kontennya,1,singkatan_lanjutan,tolol,umpatan,sintetis
+385,you are such a b*tch,1,sensor_bintang,bitch,umpatan,sintetis
+386,"videonya bagus banget, makasih udah share",0,bukan_toxic,,bukan_toxic,sintetis
+387,semoga masalahnya cepat selesai,0,bukan_toxic,,bukan_toxic,sintetis
+388,gimana cara bikinnya kak?,0,bukan_toxic,,bukan_toxic,sintetis
+389,ngomong apa sih lu BaCoT 😡,1,kapital_campur,bacot,umpatan,sintetis
+390,"dasar b4j1ngan, kontennya gak guna",1,leetspeak,bajingan,umpatan,sintetis
+391,ih bréngsek amat sih 🙄,1,aksen_unicode,brengsek,umpatan,sintetis
+392,ih bur#k banget penampilannya,1,sensor_simbol_lain,burik,body_shaming,sintetis
+393,editingnya rapi 👍,0,bukan_toxic,,bukan_toxic,sintetis
+394,ngomong apa sih lu mamp*s,1,sensor_bintang,mampus,umpatan,sintetis
+395,you are such a moron wkwk,1,polos,moron,hinaan,sintetis
+396,Percuma ngomong sama orang bcot,1,singkatan,bacot,umpatan,sintetis
+397,"kreator siinting, turun aja videonya!!!",1,huruf_berulang,sinting,umpatan,sintetis
+398,ngomong apa sih lu 51nt1ng,1,leetspeak,sinting,umpatan,sintetis
+399,percuma ngomong sama orang mun4f1k wkwk,1,leetspeak,munafik,hinaan,sintetis
+400,dari awal sampai akhir seru,0,bukan_toxic,,bukan_toxic,sintetis
+401,Munafiiik banget sih lu,1,huruf_berulang,munafik,hinaan,sintetis
+402,videonya serem kayak berita bantaî wkwk,1,aksen_unicode,bantai,kekerasan,sintetis
+403,"produk ini cacat pabrik, minta refund ya",0,konteks_ambigu,,bukan_toxic,sintetis
+404,ayam bakarnya kelihatan enak,0,bukan_toxic,,bukan_toxic,sintetis
+405,mending mati aja daripada bikin konten gini,1,ancaman,mending mati aja daripada bikin konten gini,ancaman,sintetis
+406,ngeri banget ada kasus p-a-n-c-u-n-g lagi.,1,huruf_dipisah,pancung,kekerasan,sintetis
+407,ih gobloknya amat sih,1,imbuhan,goblok,umpatan,sintetis
+408,Ih gendut banget penampilannya 😡,1,polos,gendut,body_shaming,sintetis
+409,yang penting tetap saling menghargai,0,bukan_toxic,,bukan_toxic,sintetis
+410,"kreator bod*h, turun aja videonya",1,sensor_bintang,bodoh,hinaan,sintetis
+411,455h0l3 lah ini konten wkwk,1,leetspeak,asshole,umpatan,sintetis
+412,selamat atas pencapaiannya,0,bukan_toxic,,bukan_toxic,sintetis
+413,ngeri banget ada kasus b*nuh lagi,1,campuran,bunuh,kekerasan,sintetis
+414,Kok bisa ada yang tega b*nuh orang 😡,1,campuran,bunuh,kekerasan,sintetis
+415,sumpah ini orang s*4l4n parah 🙄,1,campuran,sialan,umpatan,sintetis
+416,Kok bisa orang burik gini tampil di tiktok.,1,polos,burik,body_shaming,sintetis
+417,lu tuh t0l0l tau gak,1,leetspeak,tolol,umpatan,sintetis
+418,"mantap, relate banget",0,bukan_toxic,,bukan_toxic,sintetis
+419,"komentar kayak gini bikin emosi, dasar kontol wkwk",1,polos,kontol,umpatan,sintetis
+420,5* buat video ini,0,bukan_toxic,,bukan_toxic,sintetis
+421,"Komentar kayak gini bikin emosi, dasar goblok.",1,polos,goblok,umpatan,sintetis
+422,lu tuh s*mpah tau gak,1,sensor_bintang,sampah,hinaan,sintetis
+423,"udah deh jangan sok pinter, smph",1,singkatan,sampah,hinaan,sintetis
+424,asuransi kesehatan itu penting,0,bukan_toxic,,bukan_toxic,sintetis
+425,ih jel3k banget penampilannya!!!,1,leetspeak,jelek,body_shaming,sintetis
+426,"kreator mampos, turun aja videonya wkwk",1,singkatan,mampus,umpatan,sintetis
+427,"ingat kasus mutilasi kemarin, bikin merinding 😡",1,polos,mutilasi,kekerasan,sintetis
+428,Ih LoNtE amat sih.,1,kapital_campur,lonte,umpatan,sintetis
